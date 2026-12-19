@@ -1,10 +1,10 @@
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0F2027,50:203A43,100:2C5364&text=Vanshika%20Sangtani&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Software%20Engineering&descAlignY=58](https://capsule-render.vercel.app/api?type=waving\&height=250\&color=0:0F2027,50:203A43,100:2C5364\&text=Vanshika%20Sangtani\&fontSize=45\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=40\&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Software%20Engineering\&descAlignY=58)"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0F2027,50:203A43,100:2C5364&text=Vanshika%20Sangtani&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Artificial%20Intelligence%20%7C%20Machine%20Learning%20%7C%20Software%20Engineering&descAlignY=58"/>
 
-\<h1 align="center">Hi 👋, I'm Vanshika Sangtani\</h1>
+<h1 align="center">Hi 👋, I'm Vanshika Sangtani</h1>
 
-\<h3 align="center">
-MS in Artificial Intelligence | AI/ML Researcher & Engineer
-\</h3>
+<h3 align="center">
+M.S. in Artificial Intelligence | AI/ML Researcher & Engineer
+</h3>
 
 ## 🚀 About Me
 
@@ -16,9 +16,9 @@ MS in Artificial Intelligence | AI/ML Researcher & Engineer
 
 ## 🛠️ Tech Stack
 
-\<p align="center">
-\<img src="[https://skillicons.dev/icons?i=python,pytorch,tensorflow,flask,java,mysql,postgres,mongodb,git,github,docker,aws,azure,gcp,linux,react,html,css,javascript](https://skillicons.dev/icons?i=python,pytorch,tensorflow,flask,java,mysql,postgres,mongodb,git,github,docker,aws,azure,gcp,linux,react,html,css,javascript)" />
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,flask,java,mysql,postgres,mongodb,git,github,docker,aws,azure,gcp,linux,react,html,css,javascript" />
+</p>
 
 ---
 
@@ -37,7 +37,6 @@ Developed a multimodal AI pipeline for identifying lithium-ion battery cell mode
 Built and validated a knowledge base spanning **2,038 cell models across 107 brands**.
 
 **Results:**
-
 - 99.5% cell-type identification accuracy
 - 93.3% exact-model accuracy
 - Improved chemistry prediction accuracy from 52.8% to 84.7%
@@ -78,8 +77,7 @@ Built scalable **PyTorch and Hugging Face** workflows for multimodal feature ext
 
 A real-time multiplayer chat application inspired by **gravitational time dilation** concepts from *Interstellar*.
 
-Features:
-
+**Features:**
 - Real-time communication
 - Dynamic time-rate experiences
 - Interactive multiplayer architecture
@@ -159,24 +157,24 @@ Research_Areas = {
 
 ## 📫 Connect With Me
 
-\<p align="center">
-
-\<a href="[https://www.linkedin.com/in/vanshika-sangtani/](https://www.linkedin.com/in/vanshika-sangtani/)">
-\<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" />
-\</a>
-
-\<a href="mailto\:vanshisangtu\@gmail.com"> \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" /> \</a>
-
-\</p>
-
----
-
-\<p align="center">
-\<img src="[https://komarev.com/ghpvc/?username=VanshikaS02&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=VanshikaS02\&label=Profile%20Views\&color=0e75b6\&style=flat)" />
-\</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/vanshika-sangtani/">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:vanshisangtu@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" />
+  </a>
+</p>
 
 ---
 
-\<h3 align="center">
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=VanshikaS02&label=Profile%20Views&color=0e75b6&style=flat" />
+</p>
+
+---
+
+<h3 align="center">
 ✨ Building Intelligent Systems That Are Secure, Scalable, and Impactful ✨
-\</h3>
+</h3>
