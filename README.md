@@ -3,12 +3,12 @@
 <h1 align="center">Hi 👋, I'm Vanshika Sangtani</h1>
 
 <h3 align="center">
-MS in Artificial Intelligence @ University of Michigan - Dearborn
+MS in Artificial Intelligence graduate
 </h3>
 
 ## 🚀 About Me
 
-- 🎓 Pursuing a Master's in Artificial Intelligence at **UM-Dearborn**
+- 🎓 Graduated as a Master's student in Artificial Intelligence at **UM-Dearborn**
 - 🧠 Interested in building **robust, scalable, and trustworthy AI systems**
 - 💻 Love combining research with real-world applications
 - ⚡ Fun fact: I enjoy turning complex AI ideas into impactful applications
